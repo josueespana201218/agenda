@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="es">
+<h1>Lista de Contactos </h1>
+<a> href="/nuevo/"> Nuevo Contacto</a>
+<ul>
+{for contacto in contactos}
+<li>{{contacto.nombre}} - {{contacto.email}} - {{contacto.telefono}}</li>
+{% empty %}
+<li>No hay contactos registrados.</li>
+{% endfor %}
+</ul>
